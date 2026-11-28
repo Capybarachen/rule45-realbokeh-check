@@ -1,0 +1,15 @@
+Fri Nov 27 16:34:20 PST 2026
+GPU 0: NVIDIA GeForce GTX 1080 Ti (UUID: GPU-42473232-27c7-d23c-73f8-f9dff2019380)
+FROZEN before the full run
+889178dc8e695743cf9b961e4d3dff7985e414f2960971e878978d69816fcd7f  /home/poc008/DSC180-Capstone/outputs/rbctl/data/plan45.json
+ce673122d23fd455902decbcc0c4433eb53759167aecb7effccd8ec54a34af9b  /home/poc008/DSC180-Capstone/outputs/rbctl/data/regions40.json
+910809ee824ba45c7ea85a4868094361c35a601685deb9af6b65acf6727c9753  bokeh/realbokeh_ctl/review45.json
+0c65f39435ca5d456ed0e8227e2fd1384e72f1b2001e8a19dccdb9f9b9b26efb  bokeh/realbokeh_ctl/cap_rb.py
+66c15cff20106ee0a200241062aa9b8ed24d2bd6ca17e582fc2427b62421d5e6  bokeh/realbokeh_ctl/prep_rb.py
+7091cf7d6c11c8e7e7e3d3f9a138070498a67d9228e016af38072cdf811f0b0d  bokeh/controller/results/rule42.json
+aa6a1ae86a829a1a97d20a67f49a1d88d7e008dbe91f8a383e47a047a59ecdcf  bokeh/controller/results/rule45.json
+bd2b500460de63c16eab0e9ba6b954e2e11a42ebfb9d0e2633dcb6d1cb9939f5  bokeh/controller/bd45.py
+499868e32d8513285013fc5c543568b509cbe8109206943b2ba56745bd391088  bokeh/controller/score45.py
+Fri Nov 27 18:11:59 PST 2026
+secondary script frozen before scoring
+49381e7ef28715ce8564e35315cf716e7fd7c858f41cd9fa3a965b69b9e9f51f  bokeh/realbokeh_ctl/real_rb.py

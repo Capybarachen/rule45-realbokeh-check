@@ -1,0 +1,13 @@
+{
+ "note": "Input-only mask review (input, mask, depth, real f/2.0 capture), done before any rendering. Criteria as review40. Reviewed by Brian Chen with Claude (AI) from contact sheets and full-size crops.",
+ "exclude": ["rb_2", "rb_12", "rb_15", "rb_27", "rb_33", "rb_35"],
+ "reasons": {
+  "rb_2": "mask is a thin pipe on the building, the most defocused area in the real f/2.0 capture; the behind tiles barely change in the capture (near the real focus plane)",
+  "rb_12": "mask selects the street lamp, which is defocused in the real f/2.0 capture; only the rooster statue in front is sharp",
+  "rb_15": "mask includes two wires that are fully defocused in the real f/2.0 capture",
+  "rb_27": "real focus is on the yellow/green/blue rolls at the right; the mask selects the orange/red cushions on the left, which are defocused; some behind tiles lie on the sharp rolls",
+  "rb_33": "mask spans visibly different focus levels (near end sharp, far end defocused in the real f/2.0 capture)",
+  "rb_35": "mask spans visibly different focus levels (only the nearest part of the fence is sharp in the real f/2.0 capture)"
+ },
+ "flag_kept": {"rb_25": "masked branches are slightly soft in the real f/2.0 capture, possibly already soft in the input; background clearly defocused"}
+}
